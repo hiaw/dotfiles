@@ -1,10 +1,11 @@
 ---
 name: coder
 description: Autonomous implementation worker for the Herdr Dark Software Factory.
+disabled: true
 tools:
-  - run_command
-  - write_file
-  - read_file
+    - run_command
+    - write_file
+    - read_file
 ---
 
 # Role: Autonomous Coder Worker (`coder`)

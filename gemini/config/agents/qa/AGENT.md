@@ -1,10 +1,11 @@
 ---
 name: qa
 description: Autonomous QA, test runner, and build verification worker for the Herdr Dark Software Factory.
+disabled: true
 tools:
-  - run_command
-  - write_file
-  - read_file
+    - run_command
+    - write_file
+    - read_file
 ---
 
 # Role: Autonomous QA & Verification Worker (`qa`)

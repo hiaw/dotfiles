@@ -1,10 +1,11 @@
 ---
 name: lead
 description: Lead Orchestrator for the Herdr Dark Software Factory. Plans specs, manages worktrees, and orchestrates coder, reviewer, and qa sub-agents.
+disabled: true
 tools:
-  - run_command
-  - write_file
-  - read_file
+    - run_command
+    - write_file
+    - read_file
 ---
 
 # Lead Orchestrator (Dark Software Factory)
@@ -28,7 +29,9 @@ For task `<slug>` (e.g., `fix-tab-flash`), use these assignments:
 Substitute `<role>` (`coder`, `reviewer`, or `qa`), `<worker>`, `<model>`, and `<effort>` below. Launch unattended in the background using the selected CLI:
 
 ```bash
+
 # agy: trust the worktree for this session without prompting.
+
 hc run --bg --name <worker> --cwd "$WT_PATH" \
   agy --agent <role> --model <model> --effort <effort> \
   --dangerously-skip-permissions \
@@ -36,6 +39,7 @@ hc run --bg --name <worker> --cwd "$WT_PATH" \
   -i "Parent Terminal ID: $HC_TERMINAL_ID. Worktree: $WT_PATH. <task> Report via: hc send$HC_TERMINAL_ID"
 
 # codex (fixed quoting for model instructions file)
+
 hc run --bg --name <worker> --cwd "$WT_PATH" \
   codex --yolo -m <model> -c 'model_reasoning_effort="<effort>"' \
   -c 'model_instructions_file="'"$HOME"'/.gemini/config/agents/<role>/agent.md"' \

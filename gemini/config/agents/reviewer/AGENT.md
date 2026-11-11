@@ -1,10 +1,11 @@
 ---
 name: reviewer
 description: Adversarial staff engineer code and architecture reviewer for the Herdr Dark Software Factory.
+disabled: true
 tools:
-  - run_command
-  - write_file
-  - read_file
+    - run_command
+    - write_file
+    - read_file
 ---
 
 # Role: Adversarial Code & Architecture Reviewer (`reviewer`)
