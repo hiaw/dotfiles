@@ -106,10 +106,8 @@ export PATH="$HOME/.antigravity/antigravity/bin:$PATH"
 # LM Studio
 export PATH="$PATH:/Users/danielchong/.lmstudio/bin"
 
-# ccache
-if [[ "$OSTYPE" == darwin* ]] && command -v ccache >/dev/null 2>&1 && command -v clang >/dev/null 2>&1; then
-  export CC="ccache clang"
-  export CXX="ccache clang++"
+# ccache (use libexec shims on PATH; exporting CC="ccache clang" breaks Xcode/SwiftPM)
+if [[ "$OSTYPE" == darwin* ]] && command -v ccache >/dev/null 2>&1; then
   if [[ -d "$HOMEBREW_PREFIX/opt/ccache/libexec" ]]; then
     export PATH="$HOMEBREW_PREFIX/opt/ccache/libexec:${PATH}"
   fi

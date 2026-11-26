@@ -10,5 +10,9 @@ if [[ "$SHLVL" -eq 1 && ! -o LOGIN && -s "${ZDOTDIR:-$HOME}/.zprofile" ]]; then
   source "${ZDOTDIR:-$HOME}/.zprofile"
 fi
 
+# Clear stale multi-word compiler wrappers inherited from older parent sessions
+[[ "${CC:-}" == "ccache clang" ]] && unset CC
+[[ "${CXX:-}" == "ccache clang++" ]] && unset CXX
+
 . "$HOME/.cargo/env"
 # source "/Users/danielchong/.rover/env"
