@@ -1,61 +1,44 @@
-## cli tools
-# brew "watchman"
-# brew "wget"
+# Curated Homebrew bundle (run normal `brew upgrade` without `--greedy`).
+# Self-updating apps (Android Studio, Discord, Flutter, Slack, Spotify) are
+# managed outside Homebrew; Node, Go, and pnpm are managed by mise.
 
-## development tools
-brew "awscli"
-# brew "git"
-brew "neovim"
-# brew "cocoapods"
-# brew "tmux-mem-cpu-load"
-
-## general
-# cask "firefox"
-# cask "google-chrome"
-# cask "discord"
-cask "slack"
-# cask "1password"
-# cask "rectangle"
-# cask "steam"
-cask "spotify"
-# cask "vlc"
-# cask "calibre"
-# cask "dropbox"
-# cask "handbrake"
-
-## Development"
-# cask "android-studio"
-cask "visual-studio-code"
-# cask "sourcetree"
-# cask "flipper"
-# cask "insomnia"
-# cask "iterm2"
-cask "nikitabobko/tap/aerospace"
-
-## Quick Look Plugins
-# cask "betterzipql"
-# cask "qlcolorcode"
-# cask "qlimagesize"
-# cask "qlmarkdown"
-# cask "qlprettypatch"
-# cask "qlstephen"
-# cask "quicklook-csv"
-# cask "quicklook-json"
-# cask "suspicious-package"
-# cask "webpquicklook"
-
-## Mac App Store
-# mas "TestFlight", id: 899247664
-# mas "Xcode", id: 497799835
-# mas "HP Smart", id: 1474276998
-# mas "Grammarly", id: 1462114288
-# mas "Keynote", id: 409183694
-# mas "Numbers", id: 409203825
-# mas "Pages", id: 409201541
-
-# Neovim
-brew "ripgrep"
-brew "fd"
+## CLI utilities
 brew "ast-grep"
+brew "coreutils"
+brew "fd"
+brew "fzf"
+brew "gh"
+brew "imagemagick"
 brew "lazygit"
+brew "pngpaste"
+brew "ripgrep"
+brew "wget"
+brew "worktrunk"
+brew "yq"
+brew "zellij"
+
+## Development & toolchains
+brew "ccache"
+brew "elixir"
+brew "mise"
+brew "neovim"
+brew "stylua"
+brew "uv"
+
+## Cloud & payments
+brew "awscli"
+brew "flyctl"
+brew "stripe-cli"
+
+## Mobile (iOS / Flutter releases)
+brew "cocoapods"
+brew "fastlane"
+
+## Casks
+cask "1password-cli"
+cask "db-browser-for-sqlite"
 cask "font-hack-nerd-font"
+cask "nikitabobko/tap/aerospace"
+cask "steam"
+cask "wezterm"
+cask "zulu@17"

@@ -84,15 +84,12 @@ case ":$PATH:" in
   *) export PATH="$PNPM_HOME:$PATH" ;;
 esac
 
-# bun
+# bun (keep ~/.bun/bin at end for standalone tools like omp/wrangler without shadowing mise)
 export BUN_INSTALL="$HOME/.bun"
-export PATH="$BUN_INSTALL/bin:$PATH"
+export PATH="$PATH:$BUN_INSTALL/bin"
 
 # sst
 export PATH=$HOME/.sst/bin:$PATH
-
-# Flutter
-export PATH=$HOME/Documents/flutter/ff_flutter_sdk/flutter/bin/:$PATH
 
 # Dart pub cache
 export PATH="$PATH":"$HOME/.pub-cache/bin"
@@ -123,11 +120,6 @@ export AWS_SDK_LOAD_CONFIG=1
 # Created by `pipx` on 2023-11-08 00:49:01
 export PATH="$PATH:${ZDOTDIR:-$HOME}/.local/bin"
 
-
-
 # Kiro CLI post block disabled with the pre block above.
 # [[ -f "${HOME}/Library/Application Support/kiro-cli/shell/zprofile.post.zsh" ]] && builtin source "${HOME}/Library/Application Support/kiro-cli/shell/zprofile.post.zsh"
 
-export ANTHROPIC_DEFAULT_OPUS_MODEL="GLM-5.2"
-export ANTHROPIC_DEFAULT_SONNET_MODEL="GLM-4.7"
-export ANTHROPIC_DEFAULT_HAIKU_MODEL="GLM-4.5-Air"
